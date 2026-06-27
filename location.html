@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./aircenter.html">
+    <link rel="stylesheet" href="./index.html">
+    <link rel="stylesheet" href="./service.html">
+    <link rel="stylesheet" href="./shop.html">
+    <link rel="stylesheet" href="./smatrphone.html">
+    <link rel="stylesheet" href="./tailind.config.js">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Location</title>
+</head>
+
+<body>
+    <header class="navbar bg-base-100 shadow-md  z-50 transition-all duration-300">
+        <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] flex flex-col gap-4 py-3">
+
+            <div
+                class="w-full hidden lg:flex justify-between items-center text-xs opacity-70 border-b pb-2 border-base-300">
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-primary hover:underline transition">Доска объявлений</a>
+                    <a href="./service.html" class="hover:text-primary hover:underline transition">Сервисный центр</a>
+                    <a href="./index.html" class="text-primary font-bold">Интернет-магазин Dilly</a>
+                    <a href="#" class="hover:text-primary hover:underline transition">Скидки</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span>📍 Москва</span>
+                    <a href="#" class="hover:text-primary hover:underline transition">👤 Вход / Регистрация</a>
+                </div>
+            </div>
+
+
+            <section
+                class="bg-base-100 border-b border-base-200 py-3 sticky top-[76px] z-40 transition-all duration-200">
+                <div
+                    class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] flex flex-col md:flex-row items-center justify-between gap-4">
+
+                    <nav
+                        class="flex items-center gap-6 text-sm font-bold w-full md:w-auto justify-center md:justify-start">
+                        <a href="./aircenter.html"
+                            class="text-success flex items-center gap-1.5 hover:opacity-80 active:scale-95 transition-all">
+                            🛠️ Что мы чиним ❯
+                        </a>
+                        <a href="./location.html"
+                            class="text-base-content flex items-center gap-1.5 opacity-80 hover:text-success hover:opacity-100 active:scale-95 transition-all">
+                            🏠 Адреса сервисов
+                        </a>
+                    </nav>
+
+                    <form
+                        class="flex flex-1 max-w-md join w-full shadow-sm rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+                        <div class="relative w-full flex items-center bg-base-200">
+                            <span class="absolute left-3 text-base-content/40 text-xs">🔍</span>
+                            <input type="text" placeholder="Я хочу чинить..."
+                                class="input input-sm join-item w-full bg-transparent pl-8 pr-3 text-xs focus:outline-none" />
+                        </div>
+                        <button type="submit"
+                            class="btn btn-sm btn-neutral join-item text-xs font-black px-5 h-[38px] hover:btn-primary active:scale-95 transition-all">
+                            Найти
+                        </button>
+                    </form>
+
+                    <button
+                        class="btn btn-sm btn-success text-white font-black px-6 rounded-full hover:scale-105 active:scale-95 shadow-md hover:shadow-lg transition-all w-full md:w-auto">
+                        Узнать цену
+                    </button>
+
+                </div>
+            </section>
+
+        </div>
+    </header>
+
+    <main>
+        <section class=" mt-[50px]">
+            <div class="carousel w-full flex items-center ">
+                <div id="item4" class="carousel-item w-full">
+                    <img src="./img/Frame 347.png" class="w-full" />
+                </div>
+                <div id="item4" class="carousel-item w-full">
+                    <img src="./img/Frame 592.png" class="w-full" />
+                </div>
+                <div id="item3" class="carousel-item w-full">
+                    <img src="./img/main banner servise.png" class="w-full" />
+                </div>
+
+            </div>
+            <div class="flex w-full justify-center gap-2 py-2">
+                <a href="#item1" class="btn btn-xs">1</a>
+                <a href="#item2" class="btn btn-xs">2</a>
+                <a href="#item2" class="btn btn-xs">3</a>
+
+            </div>
+        </section>
+
+        <section class="mt-16 bg-base-100">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] space-y-8">
+
+                <h2 class="text-2xl font-black text-center text-base-content">Нас легко найти</h2>
+
+                <div class="flex flex-wrap gap-4 items-end justify-between border-b border-base-200 pb-6">
+                    <div class="flex flex-wrap gap-4 flex-1 max-w-xl">
+                        <div class="w-full sm:w-48">
+                            <span class="text-xs font-bold opacity-60 block mb-1">Город</span>
+                            <select class="select select-bordered select-sm w-full bg-base-100 font-bold text-sm">
+                                <option>Москва</option>
+                            </select>
+                        </div>
+                        <div class="w-full sm:w-48">
+                            <span class="text-xs font-bold opacity-60 block mb-1">Метро</span>
+                            <select class="select select-bordered select-sm w-full bg-base-100 text-sm">
+                                <option>Выбрать...</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6 text-xs font-bold opacity-80 pt-2 sm:pt-0">
+                        <button class="text-success flex items-center gap-1.5 hover:opacity-80 transition-all">
+                            <span>📋</span> Список
+                        </button>
+                        <button class="flex items-center gap-1.5 opacity-40 hover:opacity-100 transition-all">
+                            <span>📍</span> Карта
+                        </button>
+                        <button class="flex items-center gap-1.5 opacity-40 hover:opacity-100 transition-all">
+                            <span>🚇</span> Метро
+                        </button>
+                    </div>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-8 items-start">
+
+                    <div class="w-full lg:w-72 space-y-5 text-sm shrink-0">
+                        <div>
+                            <h3 class="font-black text-base text-base-content leading-tight">Москва г, Ленинградское
+                                шоссе 8к3</h3>
+                        </div>
+
+                        <div class="opacity-70 space-y-1 text-xs sm:text-sm">
+                            <p>Пн.-Пт: с 10.00 до 21.00</p>
+                            <p>Сб: с 10.00 до 21.00</p>
+                        </div>
+
+                        <div>
+                            <a href="tel:+79684308820"
+                                class="font-black text-base-content hover:text-success flex items-center gap-2 text-base transition-colors">
+                                <span>📞</span> +7 (968) 430-88-20
+                            </a>
+                        </div>
+
+                        <div class="flex items-center gap-2 font-bold text-sm">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                            <span>Войковская</span>
+                        </div>
+                    </div>
+
+                    <div
+                        class="flex-grow w-full bg-base-200 rounded-3xl overflow-hidden aspect-[16/9] min-h-[300px] border border-base-200 shadow-md">
+                        <img src="./img/image 75.png" alt="Карта" class="w-full h-full object-cover" />
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="mt-16 bg-base-100 pt-[60px] pb-[60px]">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] text-center space-y-4">
+                <h2 class="text-2xl font-black text-success">Узнайте стоимость ремонта онлайн</h2>
+                <p class="text-sm font-bold">И получите скидку 5%</p>
+                <button class="btn btn-success text-white px-8">Узнать</button>
+            </div>
+        </section>
+
+        <section class="mt-16 bg-base-200 p-[40px]">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] text-center space-y-6">
+
+                <div>
+                    <h2 class="text-2xl font-black">Остались вопросы?</h2>
+                    <p class="text-sm opacity-70">Оставьте заявку и нам менеджер свяжется с вами</p>
+                </div>
+
+                <form class="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-xl mx-auto">
+                    <div class="w-full text-left">
+                        <span class="text-xs font-bold block mb-1">Телефон</span>
+                        <input type="text" placeholder="+7 (123)-456-78-90" class="input input-bordered w-full" />
+                    </div>
+                    <button type="submit" class="btn btn-success text-white px-8 sm:mt-5">Заказать звонок</button>
+                </form>
+
+                <div class="flex items-center justify-center gap-2 text-sm font-bold">
+                    <span>Или позвоните сами</span>
+                    <a href="tel:+79684308820" class="text-success">
+                        📞 +7 (968) 430-88-20
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="mt-[150px] bg-base-100 py-8" data-aos="fade-up">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                <div class="collapse collapse-arrow bg-base-100 p-0">
+                    <input type="checkbox" class="peer" />
+
+                    <div class="collapse-title p-0 min-h-0 flex flex-col gap-4">
+                        <h2 class="text-lg sm:text-xl font-black text-base-content">
+                            Вы хотите продать или купить что-либо быстро и выгодно?
+                        </h2>
+                        <div
+                            class="text-xs sm:text-sm opacity-60 leading-relaxed max-w-5xl peer-checked:hidden line-clamp-3">
+                            К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете всё,
+                            начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А если вы
+                            продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу задачу быстро
+                            и эффективно, для этого просто добавьте объявление бесплатно!
+                        </div>
+                    </div>
+
+                    <div class="collapse-content p-0 mt-4">
+                        <div class="text-xs sm:text-sm opacity-60 space-y-4 leading-relaxed max-w-5xl">
+                            <p>
+                                К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете
+                                всё, начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А
+                                если вы продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу
+                                задачу быстро и эффективно, для этого просто добавьте объявление бесплатно!
+                            </p>
+                            <p>
+                                Широкий предложений товаров и услуг: Одежда и обувь, электроника и бытовая техника,
+                                недвижимость, автомобили, работа, предметы коллекционирования - здесь вы найдете
+                                объявления на любой вкус! Огромной аудиторией. Тысячи ваших потенциальных клиентов
+                                посещают наш сайт ежедневно. Не упускайте их, подайте объявление прямо сейчас!
+                                Удобством пользования. Продуманная структура разделов и поиск объявлений помогут вам
+                                быстро найти нужные предложения. А разместить объявление вы сможете всего в
+                                несколько кликов.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="text-xs font-bold text-primary cursor-pointer mt-2 flex items-center gap-1 select-none pointer-events-none">
+                        <span class="peer-checked:hidden">развернуть</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-base-200 py-8">
+        <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center gap-4 border-b border-base-300 pb-4 mb-6">
+                <div class="flex items-center gap-4">
+                    <img src="./img/Logo.png" alt="">
+                    <span class="text-sm opacity-70">📍 Москва</span>
+                </div>
+                <div class="flex gap-2">
+                    <button class="btn btn-sm btn-circle btn-primary">f</button>
+                    <button class="btn btn-sm btn-circle btn-primary">i</button>
+                    <button class="btn btn-sm btn-circle btn-primary">vk</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-sm mb-6">
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Доска объявлений</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Объявления</a>
+                    <a href="#" class="hover:text-primary opacity-80">Магазины</a>
+                    <a href="#" class="hover:text-primary opacity-80">Личный кабинет</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Сервисный центр</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Что мы чиним</a>
+                    <a href="#" class="hover:text-primary opacity-80">Адреса центров</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Интернет-магазин</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Каталог товаров</a>
+                    <a href="#" class="hover:text-primary opacity-80">Доставка и оплата</a>
+                    <a href="#" class="hover:text-primary opacity-80">Корзина</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Пользователям</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Гарантии</a>
+                    <a href="#" class="hover:text-primary opacity-80">Поддержка</a>
+                    <a href="#" class="hover:text-primary opacity-80">Вопрос-ответ</a>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs opacity-60 border-t border-base-300 pt-4">
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-primary">Политика</a>
+                    <a href="#" class="hover:text-primary">Соглашение</a>
+                </div>
+                <div>Dilly.ru 2026©</div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

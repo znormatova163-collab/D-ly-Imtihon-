@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./tailind.config.js">
+    <link rel="stylesheet" href="./shop.html">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <title>Dily.ru</title>
+</head>
+
+<body>
+
+    <div class="font-sans antialiased min-h-screen flex flex-col bg-base-100 text-base-content">
+
+        <header class="navbar bg-base-100 shadow-md  z-50 transition-all duration-300">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] flex flex-col gap-4 py-3">
+
+                <div
+                    class="w-full hidden lg:flex justify-between items-center text-xs opacity-70 border-b pb-2 border-base-300">
+                    <div class="flex gap-6">
+                        <a href="#" class="hover:text-primary hover:underline transition">Доска объявлений</a>
+                        <a href="./service.html" class="hover:text-primary hover:underline transition">Сервисный центр</a>
+                        <a href="./index.html" class="text-primary font-bold">Интернет-магазин Dilly</a>
+                        <a href="#" class="hover:text-primary hover:underline transition">Скидки</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <span>📍 Москва</span>
+                        <a href="#" class="hover:text-primary hover:underline transition">👤 Вход / Регистрация</a>
+                    </div>
+                </div>
+
+                <div class="w-full flex items-center justify-between gap-4">
+                    <div
+                        class="text-2xl font-black text-primary flex items-center gap-1 active:scale-95 transition cursor-pointer">
+                        <span class="text-3xl font-extrabold px-2 py-0.5  text-primary-content rounded-xl">
+                            <img src="/img/Logo.png" alt="">
+                    </div>
+
+                    <div class="dropdown">
+                        <details class="dropdown">
+                            <summary class="btn m-1"> ☰ Каталог товаров</summary>
+                            <ul class="menu dropdown-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
+                                <li><a href="./index.html">Home</a></li>
+                                <li><a href="./shop.html">Телефоны и аксессуары </a></li>
+                                <li><a href="./smatrphone.html">Смартфоны</a></li>
+                            </ul>
+                        </details>
+                    </div>
+
+                    <div class="flex-1 max-w-xl join">
+                        <input type="text" placeholder="Поиск товаров..."
+                            class="input input-bordered input-md join-item w-full bg-base-200 focus:input-primary focus:outline-none text-sm" />
+                        <button
+                            class="btn btn-md btn-neutral join-item font-bold hover:btn-primary active:scale-95 transition">Найти</button>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <div class="dropdown dropdown-end">
+                            <div tabindex="0" role="button"
+                                class="btn btn-ghost btn-circle hover:bg-base-200 active:scale-90 transition">
+                                <div class="indicator">
+                                    <span class="text-xl">🎨</span>
+                                </div>
+                            </div>
+                            <div tabindex="0"
+                                class="dropdown-content z-50 menu p-4 shadow-2xl bg-base-100 rounded-box w-52 border border-base-300">
+                                <fieldset class="fieldset space-y-1">
+                                    <label
+                                        class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                        <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                            value="light" checked />
+                                        Default
+                                    </label>
+                                    <label
+                                        class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                        <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                            value="retro" />
+                                        Retro
+                                    </label>
+                                    <label
+                                        class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                        <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                            value="cyberpunk" />
+                                        Cyberpunk
+                                    </label>
+                                    <label
+                                        class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                        <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                            value="valentine" />
+                                        Valentine
+                                    </label>
+                                    <label
+                                        class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                        <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                            value="aqua" />
+                                        Aqua
+                                    </label>
+                                </fieldset>
+                            </div>
+                        </div>
+
+                        <button
+                            class="btn btn-ghost btn-circle hover:bg-base-200 hover:text-error active:scale-90 transition">
+                            <span class="text-xl">❤️</span>
+                        </button>
+                        <button
+                            class="btn btn-ghost btn-circle hover:bg-base-200 hover:text-primary active:scale-90 transition">
+                            <span class="text-xl">🛒</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </header>
+
+        <main class="flex-grow py-10">
+
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                <section data-aos="zoom-in" class="hero  overflow-hidden">
+                    <img src="./img/Frame 603.png" alt="">
+                </section>
+
+                <section>
+                    <div class="flex justify-between items-center mb-8">
+                        <h2 class="text-2xl sm:text-3xl font-black text-base-content">Хиты продаж</h2>
+                        <a href="#" class="link link-primary font-bold text-sm">Смотреть все →</a>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 sm:gap-6">
+
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Xiaomi Redmi зеленый
+                                    </h3>
+                                    <div class="flex gap-1.5 pt-1">
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Xiaomi Redmi зеленый
+                                    </h3>
+                                    <div class="flex gap-1.5 pt-1">
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+
+
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Xiaomi Redmi зеленый
+                                    </h3>
+                                    <div class="flex gap-1.5 pt-1">
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+
+
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Xiaomi Redmi зеленый
+                                    </h3>
+                                    <div class="flex gap-1.5 pt-1">
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+
+
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Xiaomi Redmi зеленый
+                                    </h3>
+                                    <div class="flex gap-1.5 pt-1">
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+
+
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group lg:hidden">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Xiaomi Redmi зеленый
+                                    </h3>
+                                    <div class="flex gap-1.5 pt-1">
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                        <span
+                                            class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+
+
+                        </article>
+                    </div>
+                </section>
+
+            </div>
+
+            <section class="mt-16">
+                <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                    <div class="flex justify-between items-center mb-8">
+                        <h2 class="text-2xl sm:text-3xl font-black text-base-content">Новинки</h2>
+                        <a href="#" class="link link-primary font-bold text-sm">Смотреть все →</a>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 sm:gap-6">
+
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group lg:hidden">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mt-[80px]">
+                <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+
+                        <div data-aos="fade-right"
+                            class="card bg-transparent overflow-hidden hover:shadow-xl hover:-translate-y-1 active:scale-[0.99] transition-all duration-300 cursor-pointer">
+                            <img src="./img/banner servises (1).png" alt="Кешбек за любую покупку!"
+                                class="w-full h-auto object-cover rounded-3xl" />
+                        </div>
+
+                        <div data-aos="fade-left"
+                            class="card bg-transparent overflow-hidden hover:shadow-xl hover:-translate-y-1 active:scale-[0.99] transition-all duration-300 cursor-pointer">
+                            <img src="./img/banner servises.png" alt="Экспресс доставка за 2 часа"
+                                class="w-full h-auto object-cover rounded-3xl" />
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="mt-16">
+                <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                    <div class="flex justify-between items-center mb-8">
+                        <h2 class="text-2xl sm:text-3xl font-black text-base-content">Скидки </h2>
+                        <a href="#" class="link link-primary font-bold text-sm">Смотреть все →</a>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 sm:gap-6">
+
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                        <article data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group lg:hidden ">
+                            <figure class="p-3">
+                                <img src="./img/Frame 78 (1).png" alt="Apple MacBook Air 13"
+                                    class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                            </figure>
+
+                            <div class="card-body p-4 justify-between gap-4">
+                                <div class="space-y-1">
+                                    <span
+                                        class="text-[10px] uppercase font-bold tracking-wider opacity-50">Ноутбуки</span>
+                                    <h3
+                                        class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                        Apple MacBook Air 13 золотой
+                                    </h3>
+
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-base sm:text-lg font-black text-success">70 000 ₽</span>
+                                        <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                        Купить 🛒
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+                    <div class="carousel w-full mt-[90px]">
+
+                        <div id="slide2" class="carousel-item relative w-full">
+                            <img src="./img/Frame 603.png" class="w-full" />
+                            <div
+                                class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                <a href="#slide1" class="btn btn-circle">❮</a>
+                                <a href="#slide3" class="btn btn-circle">❯</a>
+                            </div>
+                        </div>
+                        <div id="slide1" class="carousel-item relative w-full">
+                            <img src="./img/Frame 177.png" class="w-full" />
+                            <div
+                                class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                <a href="#slide4" class="btn btn-circle">❮</a>
+                                <a href="#slide2" class="btn btn-circle">❯</a>
+                            </div>
+                        </div>
+
+                        <div id="slide3" class="carousel-item relative w-full">
+                            <img src="https://img.daisyui.com/images/stock/photo-1414694762283-acccc27bca85.webp"
+                                class="w-full" />
+                            <div
+                                class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                <a href="#slide2" class="btn btn-circle">❮</a>
+                                <a href="#slide4" class="btn btn-circle">❯</a>
+                            </div>
+                        </div>
+                        <div id="slide4" class="carousel-item relative w-full">
+                            <img src="https://img.daisyui.com/images/stock/photo-1665553365602-b2fb8e5d1707.webp"
+                                class="w-full" />
+                            <div
+                                class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                <a href="#slide3" class="btn btn-circle">❮</a>
+                                <a href="#slide1" class="btn btn-circle">❯</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mt-[40px]">
+                <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                    <div class="flex justify-between items-center mb-8">
+                        <h2 class="text-2xl sm:text-3xl font-black text-base-content">Популярные бренды</h2>
+                        <a href="#" class="link link-primary font-bold text-xs no-underline hover:underline">Смотреть
+                            все</a>
+                    </div>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
+
+                        <img data-aos="fade-up" src="./img/Frame 158.png" alt="Apple"
+                            class="h-16 w-full object-contain border border-base-200 rounded-2xl hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 cursor-pointer" />
+                        <img data-aos="fade-up" src="./img/Frame 159.png" alt="Samsung"
+                            class="h-16 w-full object-contain border border-base-200 rounded-2xl hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 cursor-pointer" />
+                        <img data-aos="fade-up" src="./img/Frame 160.png" alt="Xiaomi"
+                            class="h-16 w-full object-contain border border-base-200 rounded-2xl hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 cursor-pointer" />
+                        <img data-aos="fade-up" src="./img/Frame 161.png" alt="Honor"
+                            class="h-16 w-full object-contain border border-base-200 rounded-2xl hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 cursor-pointer" />
+                        <img data-aos="fade-up" src="./img/Frame 162.png" alt="Sony"
+                            class="h-16 w-full object-contain border border-base-200 rounded-2xl hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 cursor-pointer" />
+                        <img data-aos="fade-up" src="./img/Frame 163 (4).png" alt="Tefal"
+                            class="h-16 w-full object-contain border border-base-200 rounded-2xl hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 cursor-pointer" />
+
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+                <div class="flex justify-between items-center mb-8m mt-[90px]">
+                    <h2 class="text-2xl sm:text-3xl font-black text-base-content">Популярные смартфоны</h2>
+                    <a href="#" class="link link-primary font-bold text-sm">Смотреть все →</a>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 sm:gap-6 mt-[30px]">
+
+                    <article data-aos="fade-up"
+                        class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                        <figure class="p-3">
+                            <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                        </figure>
+
+                        <div class="card-body p-4 justify-between gap-4">
+                            <div class="space-y-1">
+                                <span class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                <h3
+                                    class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                    Xiaomi Redmi зеленый
+                                </h3>
+                                <div class="flex gap-1.5 pt-1">
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-1">
+                                    <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                    <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                </div>
+                                <button
+                                    class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                    Купить 🛒
+                                </button>
+                            </div>
+                        </div>
+
+
+                    </article>
+                    <article data-aos="fade-up"
+                        class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                        <figure class="p-3">
+                            <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                        </figure>
+
+                        <div class="card-body p-4 justify-between gap-4">
+                            <div class="space-y-1">
+                                <span class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                <h3
+                                    class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                    Xiaomi Redmi зеленый
+                                </h3>
+                                <div class="flex gap-1.5 pt-1">
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-1">
+                                    <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                    <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                </div>
+                                <button
+                                    class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                    Купить 🛒
+                                </button>
+                            </div>
+                        </div>
+
+
+                    </article>
+                    <article data-aos="fade-up"
+                        class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                        <figure class="p-3">
+                            <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                        </figure>
+
+                        <div class="card-body p-4 justify-between gap-4">
+                            <div class="space-y-1">
+                                <span class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                <h3
+                                    class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                    Xiaomi Redmi зеленый
+                                </h3>
+                                <div class="flex gap-1.5 pt-1">
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-1">
+                                    <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                    <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                </div>
+                                <button
+                                    class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                    Купить 🛒
+                                </button>
+                            </div>
+                        </div>
+
+
+                    </article>
+                    <article data-aos="fade-up"
+                        class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                        <figure class="p-3">
+                            <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                        </figure>
+
+                        <div class="card-body p-4 justify-between gap-4">
+                            <div class="space-y-1">
+                                <span class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                <h3
+                                    class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                    Xiaomi Redmi зеленый
+                                </h3>
+                                <div class="flex gap-1.5 pt-1">
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-1">
+                                    <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                    <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                </div>
+                                <button
+                                    class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                    Купить 🛒
+                                </button>
+                            </div>
+                        </div>
+
+
+                    </article>
+                    <article data-aos="fade-up"
+                        class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                        <figure class="p-3">
+                            <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                        </figure>
+
+                        <div class="card-body p-4 justify-between gap-4">
+                            <div class="space-y-1">
+                                <span class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                <h3
+                                    class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                    Xiaomi Redmi зеленый
+                                </h3>
+                                <div class="flex gap-1.5 pt-1">
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-1">
+                                    <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                    <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                </div>
+                                <button
+                                    class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                    Купить 🛒
+                                </button>
+                            </div>
+                        </div>
+
+
+                    </article>
+                    <article data-aos="fade-up"
+                        class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group lg:hidden">
+                        <figure class="p-3">
+                            <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                        </figure>
+
+                        <div class="card-body p-4 justify-between gap-4">
+                            <div class="space-y-1">
+                                <span class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                <h3
+                                    class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                    Xiaomi Redmi зеленый
+                                </h3>
+                                <div class="flex gap-1.5 pt-1">
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                    <span
+                                        class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-1">
+                                    <span class="text-base sm:text-lg font-black text-base-content">10 000 ₽</span>
+                                    <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                </div>
+                                <button
+                                    class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                    Купить 🛒
+                                </button>
+                            </div>
+                        </div>
+
+
+                    </article>
+                </div>
+            </section>
+
+            <section class="mt-[90px]">
+                <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+
+                        <div data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 p-4 text-center items-center justify-between min-h-[140px] cursor-pointer">
+                            <p class="text-xs sm:text-sm font-black text-base-content leading-tight">Удобная доставка
+                            </p>
+                            <img src="./img/Frame 29.png" alt="Icon" class="w-20 h-20 object-contain" />
+                        </div>
+
+                        <div data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 p-4 text-center items-center justify-between min-h-[140px] cursor-pointer">
+                            <p class="text-xs sm:text-sm font-black text-base-content leading-tight">Оплата любым
+                                способом</p>
+                            <img src="./img/money.png" alt="Icon" class="w-20 h-20 object-contain" />
+                        </div>
+
+                        <div data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 p-4 text-center items-center justify-between min-h-[140px] cursor-pointer">
+                            <p class="text-xs sm:text-sm font-black text-base-content leading-tight">Гарантийное
+                                обслуживание</p>
+                            <img src="./img/doc.png" alt="Icon" class="w-20 h-20 object-contain" />
+                        </div>
+
+                        <div data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 p-4 text-center items-center justify-between min-h-[140px] cursor-pointer">
+                            <p class="text-xs sm:text-sm font-black text-base-content leading-tight">Быстрый обмен и
+                                возврат</p>
+                            <img src="./img/Group 404.png" alt="Icon" class="w-20 h-20 object-contain" />
+                        </div>
+
+                        <div data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 p-4 text-center items-center justify-between min-h-[140px] cursor-pointer">
+                            <p class="text-xs sm:text-sm font-black text-base-content // leading-tight">Экспресс
+                                доставка</p>
+                            <img src="./img/car.png" alt="Icon" class="w-20 h-20 sm:w-24 sm:h-24 object-contain" />
+                        </div>
+
+                        <div data-aos="fade-up"
+                            class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-md hover:-translate-y-1 active:scale-95 transition-all duration-300 p-4 text-center items-center justify-between min-h-[140px] cursor-pointer">
+                            <p class="text-xs sm:text-sm font-black text-base-content leading-tight">Выгодные цены</p>
+                            <img src="./img/mac.png" alt="Icon" class="w-20 h-20 object-contain" />
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="mt-[150px] bg-base-200 py-12 rounded-3xl" data-aos="fade-up">
+                <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                    <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8">
+
+                        <div class="max-w-md space-y-2">
+                            <h2 class="text-2xl sm:text-3xl font-black text-base-content">Будь первым!</h2>
+                            <p class="text-sm opacity-70 leading-relaxed">
+                                Подпишитесь на последние обновления и узнавайте о новинках и специальных предложениях
+                                первыми
+                            </p>
+                        </div>
+
+                        <div class="w-full lg:w-auto flex-1 max-w-2xl">
+                            <form class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-start">
+
+                                <div class="flex-1 space-y-3">
+                                    <input type="email" placeholder="Ваш e-mail"
+                                        class="input input-bordered w-full bg-base-100 text-sm focus:input-primary focus:outline-none rounded-xl"
+                                        required />
+
+                                    <label class="flex items-start gap-3 cursor-pointer select-none">
+                                        <input type="checkbox" class="checkbox checkbox-xs checkbox-primary mt-0.5"
+                                            required />
+                                        <span class="text-xs opacity-75 leading-tight">
+                                            Я согласен с условиями обработки <a href="#"
+                                                class="link link-primary no-underline hover:underline">персональных
+                                                данных</a>, а также с <a href="#"
+                                                class="link link-primary no-underline hover:underline">условиями
+                                                подписки</a>
+                                        </span>
+                                    </label>
+                                </div>
+
+                                <button type="submit"
+                                    class="btn btn-primary font-bold px-8 hover:scale-105 active:scale-95 transition-all rounded-xl">
+                                    Подписаться
+                                </button>
+
+                            </form>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="mt-16 bg-base-100 py-8" data-aos="fade-up">
+                <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                    <div class="collapse collapse-arrow bg-base-100 p-0">
+                        <input type="checkbox" class="peer" />
+
+                        <div class="collapse-title p-0 min-h-0 flex flex-col gap-4">
+                            <h2 class="text-lg sm:text-xl font-black text-base-content">
+                                Вы хотите продать или купить что-либо быстро и выгодно?
+                            </h2>
+                            <div
+                                class="text-xs sm:text-sm opacity-60 leading-relaxed max-w-5xl peer-checked:hidden line-clamp-3">
+                                К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете всё,
+                                начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А если вы
+                                продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу задачу быстро
+                                и эффективно, для этого просто добавьте объявление бесплатно!
+                            </div>
+                        </div>
+
+                        <div class="collapse-content p-0 mt-4">
+                            <div class="text-xs sm:text-sm opacity-60 space-y-4 leading-relaxed max-w-5xl">
+                                <p>
+                                    К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете
+                                    всё, начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А
+                                    если вы продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу
+                                    задачу быстро и эффективно, для этого просто добавьте объявление бесплатно!
+                                </p>
+                                <p>
+                                    Широкий предложений товаров и услуг: Одежда и обувь, электроника и бытовая техника,
+                                    недвижимость, автомобили, работа, предметы коллекционирования - здесь вы найдете
+                                    объявления на любой вкус! Огромной аудиторией. Тысячи ваших потенциальных клиентов
+                                    посещают наш сайт ежедневно. Не упускайте их, подайте объявление прямо сейчас!
+                                    Удобством пользования. Продуманная структура разделов и поиск объявлений помогут вам
+                                    быстро найти нужные предложения. А разместить объявление вы сможете всего в
+                                    несколько кликов.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div
+                            class="text-xs font-bold text-primary cursor-pointer mt-2 flex items-center gap-1 select-none pointer-events-none">
+                            <span class="peer-checked:hidden">развернуть</span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+
+        <footer class="bg-base-200 py-8">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+                <div
+                    class="flex flex-col md:flex-row justify-between items-center gap-4 border-b border-base-300 pb-4 mb-6">
+                    <div class="flex items-center gap-4">
+                        <img src="./img/Logo.png" alt="">
+                        <span class="text-sm opacity-70">📍 Москва</span>
+                    </div>
+                    <div class="flex gap-2">
+                        <button class="btn btn-sm btn-circle btn-primary">f</button>
+                        <button class="btn btn-sm btn-circle btn-primary">i</button>
+                        <button class="btn btn-sm btn-circle btn-primary">vk</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-sm mb-6">
+                    <div class="flex flex-col gap-2">
+                        <h3 class="font-black">Доска объявлений</h3>
+                        <a href="#" class="hover:text-primary opacity-80">Объявления</a>
+                        <a href="#" class="hover:text-primary opacity-80">Магазины</a>
+                        <a href="#" class="hover:text-primary opacity-80">Личный кабинет</a>
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                        <h3 class="font-black">Сервисный центр</h3>
+                        <a href="#" class="hover:text-primary opacity-80">Что мы чиним</a>
+                        <a href="#" class="hover:text-primary opacity-80">Адреса центров</a>
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                        <h3 class="font-black">Интернет-магазин</h3>
+                        <a href="#" class="hover:text-primary opacity-80">Каталог товаров</a>
+                        <a href="#" class="hover:text-primary opacity-80">Доставка и оплата</a>
+                        <a href="#" class="hover:text-primary opacity-80">Корзина</a>
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                        <h3 class="font-black">Пользователям</h3>
+                        <a href="#" class="hover:text-primary opacity-80">Гарантии</a>
+                        <a href="#" class="hover:text-primary opacity-80">Поддержка</a>
+                        <a href="#" class="hover:text-primary opacity-80">Вопрос-ответ</a>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs opacity-60 border-t border-base-300 pt-4">
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-primary">Политика</a>
+                        <a href="#" class="hover:text-primary">Соглашение</a>
+                    </div>
+                    <div>Dilly.ru 2026©</div>
+                </div>
+
+            </div>
+        </footer>
+
+    </div>
+
+
+    <script>
+        AOS.init({
+            duration: 700,
+            once: true
+        });
+    </script>
+</body>
+
+</html>

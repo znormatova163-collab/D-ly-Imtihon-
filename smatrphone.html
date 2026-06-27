@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.html">
+    <link rel="stylesheet" href="./shop.html">
+    <link rel="stylesheet" href="./tailind.config.js">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <title>smatrphone</title>
+</head>
+
+<body>
+
+    <header class="navbar bg-base-100 shadow-md  z-50 transition-all duration-300">
+        <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] flex flex-col gap-4 py-3">
+
+            <div
+                class="w-full hidden lg:flex justify-between items-center text-xs opacity-70 border-b pb-2 border-base-300">
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-primary hover:underline transition">Доска объявлений</a>
+                    <a href="./service.html" class="hover:text-primary hover:underline transition">Сервисный центр</a>
+                    <a href="./index.html" class="text-primary font-bold">Интернет-магазин Dilly</a>
+                    <a href="#" class="hover:text-primary hover:underline transition">Скидки</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span>📍 Москва</span>
+                    <a href="#" class="hover:text-primary hover:underline transition">👤 Вход / Регистрация</a>
+                </div>
+            </div>
+
+            <div class="w-full flex items-center justify-between gap-4">
+                <div
+                    class="text-2xl font-black text-primary flex items-center gap-1 active:scale-95 transition cursor-pointer">
+                    <span class="text-3xl font-extrabold px-2 py-0.5  text-primary-content rounded-xl">
+                        <img src="/img/Logo.png" alt="">
+                </div>
+
+                <div class="dropdown">
+                    <details class="dropdown">
+                        <summary class="btn m-1"> ☰ Каталог товаров</summary>
+                        <ul class="menu dropdown-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
+                            <li><a href="./index.html">Home</a></li>
+                            <li><a href="./shop.html">Телефоны и аксессуары </a></li>
+                            <li><a href="./smatrphone.html">Смартфоны</a></li>
+                        </ul>
+                    </details>
+                </div>
+
+                <div class="flex-1 max-w-xl join">
+                    <input type="text" placeholder="Поиск товаров..."
+                        class="input input-bordered input-md join-item w-full bg-base-200 focus:input-primary focus:outline-none text-sm" />
+                    <button
+                        class="btn btn-md btn-neutral join-item font-bold hover:btn-primary active:scale-95 transition">Найти</button>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <div class="dropdown dropdown-end">
+                        <div tabindex="0" role="button"
+                            class="btn btn-ghost btn-circle hover:bg-base-200 active:scale-90 transition">
+                            <div class="indicator">
+                                <span class="text-xl">🎨</span>
+                            </div>
+                        </div>
+                        <div tabindex="0"
+                            class="dropdown-content z-50 menu p-4 shadow-2xl bg-base-100 rounded-box w-52 border border-base-300">
+                            <fieldset class="fieldset space-y-1">
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="light" checked />
+                                    Default
+                                </label>
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="retro" />
+                                    Retro
+                                </label>
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="cyberpunk" />
+                                    Cyberpunk
+                                </label>
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="valentine" />
+                                    Valentine
+                                </label>
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="aqua" />
+                                    Aqua
+                                </label>
+                            </fieldset>
+                        </div>
+                    </div>
+
+                    <button
+                        class="btn btn-ghost btn-circle hover:bg-base-200 hover:text-error active:scale-90 transition">
+                        <span class="text-xl">❤️</span>
+                    </button>
+                    <button
+                        class="btn btn-ghost btn-circle hover:bg-base-200 hover:text-primary active:scale-90 transition">
+                        <span class="text-xl">🛒</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+
+    <main>
+        <section class="mt-16">
+            <div
+                class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] bg-base-100 border border-base-200 rounded-3xl p-4 sm:p-8 shadow-xl">
+
+                <h1 class="text-xl sm:text-2xl font-black mb-6">Смартфон Apple iPhone 11 128GB с новой комплектацией
+                    (зеленый)</h1>
+
+                <div class="flex flex-col lg:flex-row gap-8 items-start mb-12">
+
+                    <div class="w-full lg:w-1/2 space-y-4">
+                        <div class=" rounded-3xl p-4 flex items-center justify-center aspect-square max-h-[450px]">
+                            <img src="./img/image 124.png" alt="iPhone 11" class="h-full object-contain" />
+                        </div>
+                        <div class="flex gap-2 justify-center">
+                            <button class="w-16 h-16 border border-primary rounded-xl p-1 bg-base-100"><img
+                                    src="./img/image 125.png" class="w-full h-full object-contain" /></button>
+                            <button class="w-16 h-16 border border-base-300 rounded-xl p-1 bg-base-100"><img
+                                    src="./img/image 127.png" class="w-full h-full object-contain" /></button>
+                            <button class="w-16 h-16 border border-base-300 rounded-xl p-1 bg-base-100"><img
+                                    src="./img/image 126.png" class="w-full h-full object-contain" /></button>
+                        </div>
+                    </div>
+
+                    <div class="w-full lg:w-1/2 flex flex-col md:flex-row gap-6">
+
+                        <div class="flex-1 space-y-6">
+                            <div class="space-y-2">
+                                <span class="text-xs opacity-50 font-bold">Объем памяти</span>
+                                <div class="flex gap-2">
+                                    <button class="btn btn-xs btn-outline rounded-lg">64</button>
+                                    <button class="btn btn-xs btn-primary rounded-lg">128</button>
+                                    <button class="btn btn-xs btn-outline rounded-lg">256</button>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <span class="text-xs opacity-50 font-bold">Цвет</span>
+                                <div class="flex gap-2">
+                                    <span
+                                        class="w-5 h-5 rounded-full bg-emerald-200 border border-primary cursor-pointer ring-2 ring-offset-2 ring-primary"></span>
+                                    <span class="w-5 h-5 rounded-full bg-slate-800 cursor-pointer"></span>
+                                    <span class="w-5 h-5 rounded-full bg-amber-200 cursor-pointer"></span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2 text-sm">
+                                <span class="text-xs opacity-50 font-bold block mb-1">Характеристики</span>
+                                <p class="opacity-70">Диагональ: <span class="font-bold">5 дюймов</span></p>
+                                <p class="opacity-70">Объем встроенной памяти: <span class="font-bold">32 ГБ</span></p>
+                                <p class="opacity-70">Объем оперативной памяти: <span class="font-bold">3 ГБ</span></p>
+                                <a href="#" class="link link-primary font-bold text-xs no-underline">Все
+                                    характеристики</a>
+                            </div>
+                        </div>
+
+                        <div class="w-full md:w-64 space-y-4">
+                            <div class="bg-base-200 p-5 rounded-2xl space-y-4">
+                                <div class="text-center md:text-left">
+                                    <span class="text-xs opacity-50">Цена</span>
+                                    <p class="text-2xl font-black">30 000 ₽</p>
+                                </div>
+                                <div class="flex justify-between text-xs opacity-70">
+                                    <button class="hover:text-primary">⚖️ Сравнить</button>
+                                    <button class="hover:text-error">❤️ В избранное</button>
+                                </div>
+                                <button class="btn btn-success text-white w-full font-bold">Купить</button>
+                                <div class="text-xs text-center opacity-60">🚚 Доставка</div>
+                            </div>
+
+                            <button class="btn btn-success btn-outline w-full text-xs font-bold gap-2">
+                                Подробнее про доставку и оплату ➔
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div role="tablist" class="tabs tabs-boxed bg-base-200 p-1 mb-8 flex flex-wrap gap-1">
+                    <a role="tab" class="tab tab-active font-bold flex-1 text-xs">Характеристики</a>
+                    <a role="tab" class="tab font-bold flex-1 text-xs">Аксессуары</a>
+                    <a role="tab" class="tab font-bold flex-1 text-xs">Отзывы</a>
+                    <a role="tab" class="tab font-bold flex-1 text-xs">Рассрочка и кредит</a>
+                    <a role="tab" class="tab font-bold flex-1 text-xs">Наличие и доставка</a>
+                    <a role="tab" class="tab font-bold flex-1 text-xs">Описание</a>
+                </div>
+
+                <div class="space-y-6 max-w-3xl">
+                    <h2 class="text-xl font-black">Характеристики</h2>
+
+                    <div class="space-y-3">
+                        <h3 class="font-bold text-sm border-b pb-1 opacity-60">Основные характеристики</h3>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Память</span><span class="font-bold">128 ГБ</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Цвет</span><span class="font-bold">зеленый</span></div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h3 class="font-bold text-sm border-b pb-1 opacity-60">Процессор</h3>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Процессор</span><span class="font-bold">A 14 Bionic</span></div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h3 class="font-bold text-sm border-b pb-1 opacity-60">Дисплей</h3>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Диагональ</span><span class="font-bold">6,1"</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Технологии дисплея</span><span class="font-bold">True Tone</span>
+                        </div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Тип пикселя</span><span class="font-bold">OLED</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Плотность пикселей на дюйм</span><span class="font-bold">460
+                                пикс/дюйм</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Контрастность</span><span class="font-bold">2000000:1</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Яркость</span><span class="font-bold">625 кд/м²</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Разрешение</span><span class="font-bold">2532*1170</span></div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h3 class="font-bold text-sm border-b pb-1 opacity-60">Камера</h3>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Разрешение камеры</span><span class="font-bold">12 Мп</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Тип объектива</span><span
+                                class="font-bold text-right max-w-[200px]">широкоугольный, сверхширокоугольный</span>
+                        </div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Диафрагма</span><span
+                                class="font-bold text-right max-w-[200px]">широкоугольная: f/1.6, сверхширокоугольная:
+                                f/2.4</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Стабилизация изображения</span><span
+                                class="font-bold">оптическая</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Зум (фото)</span><span
+                                class="font-bold text-right max-w-[200px]">цифровой 5x, оптический 2x (на
+                                уменьшение)</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Количество линз</span><span
+                                class="font-bold text-right max-w-[200px]">пятилинзовый, семилинзовый</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200"><span
+                                class="opacity-70">Защита объектива</span><span class="font-bold">сапфировое
+                                стекло</span></div>
+                        <div class="flex justify-between text-sm py-1 border-b border-base-200 items-start">
+                            <span class="opacity-70 pt-1">Функции камеры</span>
+                            <span class="font-bold text-right max-w-[250px] block space-y-1 text-xs opacity-90">
+                                <span>вспышка True Tone с функцией Slow Sync,</span>
+                                <span>режим «Портрет» с улучшенным эффектом боке и функцией «Глубина»,</span>
+                                <span>автоматическая стабилизация изображения,</span>
+                                <span>функция Smart HDR 3,</span>
+                                <span>ночной режим,</span>
+                                <span>панорамная съёмка,</span>
+                                <span>серийная съёмка,</span>
+                                <span>режим таймера,</span>
+                                <span>привязка фотографий к месту съёмки,</span>
+                                <span>портретное освещение,</span>
+                                <span>коррекция искажений объектива,</span>
+                                <span>технология Deep Fusion,</span>
+                                <span>поддержка Focus Pixels на всей матрице,</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <section class="mt-16">
+                    <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                        <h2 class="text-xl sm:text-2xl font-black text-base-content mb-8">Вместе с этим товаром покупают
+                        </h2>
+
+                        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+
+                            <article
+                                class="card bg-base-100 border border-base-200 p-3 justify-between gap-3 hover:shadow-xl hover:-translate-y-1 active:scale-[0.99] transition-all duration-300 relative group">
+                                <button
+                                    class="btn btn-ghost btn-circle btn-sm absolute top-3 right-3 z-10 text-base-content/40 hover:text-error hover:bg-base-200 transition-colors">❤️</button>
+                                <div>
+                                    <figure
+                                        class="p-2 aspect-square bg-base-200 rounded-2xl flex items-center justify-center overflow-hidden">
+                                        <img src="./img/image 196.png" alt="Apple AirPods Pro"
+                                            class="w-24 h-24 object-contain group-hover:scale-105 transition-transform duration-300" />
+                                    </figure>
+                                    <div class="mt-3 space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-40 block">Беспроводные
+                                            наушники</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Apple AirPods Pro</h3>
+                                    </div>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-sm sm:text-base font-black text-success">10 000 ₽</span>
+                                        <div class="flex items-center text-xs opacity-80 gap-1">⭐ 4 <span
+                                                class="opacity-50">(25)</span></div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">Купить
+                                        🛒</button>
+                                </div>
+                            </article>
+
+                            <article
+                                class="card bg-base-100 border border-base-200 p-3 justify-between gap-3 hover:shadow-xl hover:-translate-y-1 active:scale-[0.99] transition-all duration-300 relative group">
+                                <button
+                                    class="btn btn-ghost btn-circle btn-sm absolute top-3 right-3 z-10 text-base-content/40 hover:text-error hover:bg-base-200 transition-colors">❤️</button>
+                                <div>
+                                    <figure
+                                        class="p-2 aspect-square bg-base-200 rounded-2xl flex items-center justify-center overflow-hidden">
+                                        <img src="./img/image 197.png" alt="LuxCase"
+                                            class="w-24 h-24 object-contain group-hover:scale-105 transition-transform duration-300" />
+                                    </figure>
+                                    <div class="mt-3 space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-40 block">Стекло
+                                            защитное</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            LuxCase iPhone 11/iPhone XR 3D</h3>
+                                    </div>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-sm sm:text-base font-black text-success">1 299 ₽</span>
+                                        <div class="flex items-center text-xs opacity-80 gap-1">⭐ 4 <span
+                                                class="opacity-50">(25)</span></div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">Купить
+                                        🛒</button>
+                                </div>
+                            </article>
+
+                            <article
+                                class="card bg-base-100 border border-base-200 p-3 justify-between gap-3 hover:shadow-xl hover:-translate-y-1 active:scale-[0.99] transition-all duration-300 relative group">
+                                <button
+                                    class="btn btn-ghost btn-circle btn-sm absolute top-3 right-3 z-10 text-base-content/40 hover:text-error hover:bg-base-200 transition-colors">❤️</button>
+                                <div>
+                                    <figure
+                                        class="p-2 aspect-square bg-base-200 rounded-2xl flex items-center justify-center overflow-hidden">
+                                        <img src="./img/image 198.png" alt="Apple Watch"
+                                            class="w-24 h-24 object-contain group-hover:scale-105 transition-transform duration-300" />
+                                    </figure>
+                                    <div class="mt-3 space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-40 block">Часы</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Apple Watch SE GPS 44мм</h3>
+                                    </div>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-sm sm:text-base font-black text-success">26 000 ₽</span>
+                                        <div class="flex items-center text-xs opacity-80 gap-1">⭐ 4 <span
+                                                class="opacity-50">(25)</span></div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">Купить
+                                        🛒</button>
+                                </div>
+                            </article>
+
+                            <article
+                                class="card bg-base-100 border border-base-200 p-3 justify-between gap-3 hover:shadow-xl hover:-translate-y-1 active:scale-[0.99] transition-all duration-300 relative group">
+                                <button
+                                    class="btn btn-ghost btn-circle btn-sm absolute top-3 right-3 z-10 text-base-content/40 hover:text-error hover:bg-base-200 transition-colors">❤️</button>
+                                <div>
+                                    <figure
+                                        class="p-2 aspect-square bg-base-200 rounded-2xl flex items-center justify-center overflow-hidden">
+                                        <img src="./img/image 199.png" alt="Apple Case"
+                                            class="w-24 h-24 object-contain group-hover:scale-105 transition-transform duration-300" />
+                                    </figure>
+                                    <div class="mt-3 space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-40 block">Клип-кейс</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Apple iPhone 11 MWVU2ZM/A</h3>
+                                        <div class="flex gap-1 pt-1">
+                                            <span
+                                                class="w-2.5 h-2.5 rounded-full bg-slate-400 border border-base-content/10 cursor-pointer"></span>
+                                            <span
+                                                class="w-2.5 h-2.5 rounded-full bg-emerald-200 border border-base-content/10 cursor-pointer"></span>
+                                            <span
+                                                class="w-2.5 h-2.5 rounded-full bg-slate-800 border border-base-content/10 cursor-pointer"></span>
+                                            <span
+                                                class="w-2.5 h-2.5 rounded-full bg-orange-300 border border-base-content/10 cursor-pointer"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-1">
+                                        <span class="text-sm sm:text-base font-black text-success">990 ₽</span>
+                                        <div class="flex items-center text-xs opacity-80 gap-1">⭐ 4 <span
+                                                class="opacity-50">(25)</span></div>
+                                    </div>
+                                    <button
+                                        class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">Купить
+                                        🛒</button>
+                                </div>
+                            </article>
+
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+        </section>
+
+        <section class="mt-[150px] bg-base-100 py-8" data-aos="fade-up">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                <div class="collapse collapse-arrow bg-base-100 p-0">
+                    <input type="checkbox" class="peer" />
+
+                    <div class="collapse-title p-0 min-h-0 flex flex-col gap-4">
+                        <h2 class="text-lg sm:text-xl font-black text-base-content">
+                            Вы хотите продать или купить что-либо быстро и выгодно?
+                        </h2>
+                        <div
+                            class="text-xs sm:text-sm opacity-60 leading-relaxed max-w-5xl peer-checked:hidden line-clamp-3">
+                            К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете всё,
+                            начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А если вы
+                            продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу задачу быстро
+                            и эффективно, для этого просто добавьте объявление бесплатно!
+                        </div>
+                    </div>
+
+                    <div class="collapse-content p-0 mt-4">
+                        <div class="text-xs sm:text-sm opacity-60 space-y-4 leading-relaxed max-w-5xl">
+                            <p>
+                                К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете
+                                всё, начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А
+                                если вы продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу
+                                задачу быстро и эффективно, для этого просто добавьте объявление бесплатно!
+                            </p>
+                            <p>
+                                Широкий предложений товаров и услуг: Одежда и обувь, электроника и бытовая техника,
+                                недвижимость, автомобили, работа, предметы коллекционирования - здесь вы найдете
+                                объявления на любой вкус! Огромной аудиторией. Тысячи ваших потенциальных клиентов
+                                посещают наш сайт ежедневно. Не упускайте их, подайте объявление прямо сейчас!
+                                Удобством пользования. Продуманная структура разделов и поиск объявлений помогут вам
+                                быстро найти нужные предложения. А разместить объявление вы сможете всего в
+                                несколько кликов.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="text-xs font-bold text-primary cursor-pointer mt-2 flex items-center gap-1 select-none pointer-events-none">
+                        <span class="peer-checked:hidden">развернуть</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer class="bg-base-200 py-8">
+        <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center gap-4 border-b border-base-300 pb-4 mb-6">
+                <div class="flex items-center gap-4">
+                    <img src="./img/Logo.png" alt="">
+                    <span class="text-sm opacity-70">📍 Москва</span>
+                </div>
+                <div class="flex gap-2">
+                    <button class="btn btn-sm btn-circle btn-primary">f</button>
+                    <button class="btn btn-sm btn-circle btn-primary">i</button>
+                    <button class="btn btn-sm btn-circle btn-primary">vk</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-sm mb-6">
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Доска объявлений</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Объявления</a>
+                    <a href="#" class="hover:text-primary opacity-80">Магазины</a>
+                    <a href="#" class="hover:text-primary opacity-80">Личный кабинет</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Сервисный центр</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Что мы чиним</a>
+                    <a href="#" class="hover:text-primary opacity-80">Адреса центров</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Интернет-магазин</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Каталог товаров</a>
+                    <a href="#" class="hover:text-primary opacity-80">Доставка и оплата</a>
+                    <a href="#" class="hover:text-primary opacity-80">Корзина</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Пользователям</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Гарантии</a>
+                    <a href="#" class="hover:text-primary opacity-80">Поддержка</a>
+                    <a href="#" class="hover:text-primary opacity-80">Вопрос-ответ</a>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs opacity-60 border-t border-base-300 pt-4">
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-primary">Политика</a>
+                    <a href="#" class="hover:text-primary">Соглашение</a>
+                </div>
+                <div>Dilly.ru 2026©</div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+<script>
+    AOS.init({
+        duration: 700,
+        once: true
+    });
+</script>
+
+</html>

@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./tailind.config.js">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <title>shop</title>
+</head>
+
+<body>
+
+
+    <header class="navbar bg-base-100 shadow-md  z-50 transition-all duration-300">
+        <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] flex flex-col gap-4 py-3">
+
+            <div
+                class="w-full hidden lg:flex justify-between items-center text-xs opacity-70 border-b pb-2 border-base-300">
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-primary hover:underline transition">Доска объявлений</a>
+                    <a href="./service.html" class="hover:text-primary hover:underline transition">Сервисный центр</a>
+                    <a href="./index.html" class="text-primary font-bold">Интернет-магазин Dilly</a>
+                    <a href="#" class="hover:text-primary hover:underline transition">Скидки</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span>📍 Москва</span>
+                    <a href="#" class="hover:text-primary hover:underline transition">👤 Вход / Регистрация</a>
+                </div>
+            </div>
+
+            <div class="w-full flex items-center justify-between gap-4">
+                <div
+                    class="text-2xl font-black text-primary flex items-center gap-1 active:scale-95 transition cursor-pointer">
+                    <span class="text-3xl font-extrabold px-2 py-0.5  text-primary-content rounded-xl">
+                        <img src="/img/Logo.png" alt="">
+                </div>
+
+                <div class="dropdown">
+                    <details class="dropdown">
+                        <summary class="btn m-1"> ☰ Каталог товаров</summary>
+                        <ul class="menu dropdown-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
+                            <li><a href="./index.html">Home</a></li>
+                            <li><a href="./shop.html">Телефоны и аксессуары </a></li>
+                            <li><a href="./">Смартфоны</a></li>
+
+                        </ul>
+                    </details>
+                </div>
+
+                <div class="flex-1 max-w-xl join">
+                    <input type="text" placeholder="Поиск товаров..."
+                        class="input input-bordered input-md join-item w-full bg-base-200 focus:input-primary focus:outline-none text-sm" />
+                    <button
+                        class="btn btn-md btn-neutral join-item font-bold hover:btn-primary active:scale-95 transition">Найти</button>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <div class="dropdown dropdown-end">
+                        <div tabindex="0" role="button"
+                            class="btn btn-ghost btn-circle hover:bg-base-200 active:scale-90 transition">
+                            <div class="indicator">
+                                <span class="text-xl">🎨</span>
+                            </div>
+                        </div>
+                        <div tabindex="0"
+                            class="dropdown-content z-50 menu p-4 shadow-2xl bg-base-100 rounded-box w-52 border border-base-300">
+                            <fieldset class="fieldset space-y-1">
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="light" checked />
+                                    Default
+                                </label>
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="retro" />
+                                    Retro
+                                </label>
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="cyberpunk" />
+                                    Cyberpunk
+                                </label>
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="valentine" />
+                                    Valentine
+                                </label>
+                                <label
+                                    class="flex gap-2 cursor-pointer items-center p-1 rounded hover:bg-base-200 font-medium text-sm">
+                                    <input type="radio" name="theme-radios" class="radio radio-sm theme-controller"
+                                        value="aqua" />
+                                    Aqua
+                                </label>
+                            </fieldset>
+                        </div>
+                    </div>
+
+                    <button
+                        class="btn btn-ghost btn-circle hover:bg-base-200 hover:text-error active:scale-90 transition">
+                        <span class="text-xl">❤️</span>
+                    </button>
+                    <button
+                        class="btn btn-ghost btn-circle hover:bg-base-200 hover:text-primary active:scale-90 transition">
+                        <span class="text-xl">🛒</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="mt-16">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                <div class="mb-8">
+                    <h1 class="text-3xl font-black mb-4">Смартфоны</h1>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="btn btn-sm btn-outline">Apple</button>
+                        <button class="btn btn-sm btn-primary">Samsung</button>
+                        <button class="btn btn-sm btn-outline">Huawei</button>
+                        <button class="btn btn-sm btn-outline">Xiaomi</button>
+                        <button class="btn btn-sm btn-outline">Honor</button>
+                        <button class="btn btn-sm btn-outline">Vivo</button>
+                    </div>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-6">
+
+                    <div class="w-full lg:w-64 space-y-6 shrink-0">
+
+                        <div class="bg-base-200 p-4 rounded-2xl space-y-3">
+                            <h3 class="font-black text-sm">Цена</h3>
+                            <div class="flex gap-2">
+                                <input type="text" placeholder="от"
+                                    class="input input-bordered input-sm w-full bg-base-100" />
+                                <input type="text" placeholder="до"
+                                    class="input input-bordered input-sm w-full bg-base-100" />
+                            </div>
+                            <input type="range" min="0" max="100" value="40" class="range range-xs range-primary" />
+                        </div>
+
+                        <div class="bg-base-200 p-4 rounded-2xl space-y-3">
+                            <h3 class="font-black text-sm">Бренд</h3>
+                            <div class="form-control gap-2">
+                                <label class="flex items-center gap-2 cursor-pointer text-sm">
+                                    <input type="checkbox" checked class="checkbox checkbox-xs checkbox-primary" />
+                                    Apple
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer text-sm">
+                                    <input type="checkbox" class="checkbox checkbox-xs checkbox-primary" /> Xiaomi
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer text-sm">
+                                    <input type="checkbox" class="checkbox checkbox-xs checkbox-primary" /> Samsung
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer text-sm">
+                                    <input type="checkbox" class="checkbox checkbox-xs checkbox-primary" /> Honor
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <button class="btn btn-primary w-full btn-sm font-bold">Применить</button>
+                            <button class="btn btn-outline w-full btn-sm font-bold">Сбросить</button>
+                        </div>
+
+                        <div class="bg-base-200 p-6 rounded-2xl text-center space-y-4">
+                            <h3 class="font-black text-lg">Новый смартфон Galaxy S20 EF</h3>
+                            <div
+                                class=" w-full h-32 rounded-xl flex items-center justify-center mt-[60px] font-bold text-xs ">
+                                <img src="./img/image 188.png" alt="">
+                            </div>
+                            <span class="text-xs font-black tracking-wider opacity-60">SAMSUNG</span>
+                        </div>
+
+                    </div>
+
+                    <div class="flex-1">
+
+                        <div class="flex justify-between items-center mb-6 border-b pb-4 border-base-300">
+                            <span class="text-sm opacity-60">1200 товаров</span>
+                            <select class="select select-sm select-ghost font-bold text-sm">
+                                <option>По новизне</option>
+                                <option>Подешевле</option>
+                                <option>Подороже</option>
+                            </select>
+                        </div>
+
+                        <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4">
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+                            <article data-aos="fade-up"
+                                class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-xl hover:-translate-y-2 active:scale-95 transition-all duration-300 group">
+                                <figure class="p-3">
+                                    <img src="./img/Frame 78.png" alt="Xiaomi Redmi"
+                                        class="w-full aspect-square object-contain bg-base-200 rounded-2xl group-hover:scale-105 transition-all duration-300" />
+                                </figure>
+
+                                <div class="card-body p-4 justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <span
+                                            class="text-[10px] uppercase font-bold tracking-wider opacity-50">Смартфоны</span>
+                                        <h3
+                                            class="card-title text-xs sm:text-sm font-bold text-base-content group-hover:text-primary transition-colors line-clamp-2">
+                                            Xiaomi Redmi зеленый
+                                        </h3>
+                                        <div class="flex gap-1.5 pt-1">
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-success cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-info cursor-pointer hover:scale-125 transition-transform"></span>
+                                            <span
+                                                class="w-3 h-3 rounded-full bg-warning cursor-pointer hover:scale-125 transition-transform"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="space-y-2">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <span class="text-base sm:text-lg font-black text-base-content">10 000
+                                                ₽</span>
+                                            <div class="badge badge-warning badge-sm font-bold">⭐ 4.8</div>
+                                        </div>
+                                        <button
+                                            class="btn btn-sm btn-outline btn-primary w-full font-bold group-hover:btn-primary group-hover:text-primary-content active:scale-95 transition-all">
+                                            Купить 🛒
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </article>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <section class="mt-[150px] bg-base-100 py-8" data-aos="fade-up">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                <div class="collapse collapse-arrow bg-base-100 p-0">
+                    <input type="checkbox" class="peer" />
+
+                    <div class="collapse-title p-0 min-h-0 flex flex-col gap-4">
+                        <h2 class="text-lg sm:text-xl font-black text-base-content">
+                            Вы хотите продать или купить что-либо быстро и выгодно?
+                        </h2>
+                        <div
+                            class="text-xs sm:text-sm opacity-60 leading-relaxed max-w-5xl peer-checked:hidden line-clamp-3">
+                            К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете всё,
+                            начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А если вы
+                            продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу задачу быстро
+                            и эффективно, для этого просто добавьте объявление бесплатно!
+                        </div>
+                    </div>
+
+                    <div class="collapse-content p-0 mt-4">
+                        <div class="text-xs sm:text-sm opacity-60 space-y-4 leading-relaxed max-w-5xl">
+                            <p>
+                                К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете
+                                всё, начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А
+                                если вы продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу
+                                задачу быстро и эффективно, для этого просто добавьте объявление бесплатно!
+                            </p>
+                            <p>
+                                Широкий предложений товаров и услуг: Одежда и обувь, электроника и бытовая техника,
+                                недвижимость, автомобили, работа, предметы коллекционирования - здесь вы найдете
+                                объявления на любой вкус! Огромной аудиторией. Тысячи ваших потенциальных клиентов
+                                посещают наш сайт ежедневно. Не упускайте их, подайте объявление прямо сейчас!
+                                Удобством пользования. Продуманная структура разделов и поиск объявлений помогут вам
+                                быстро найти нужные предложения. А разместить объявление вы сможете всего в
+                                несколько кликов.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="text-xs font-bold text-primary cursor-pointer mt-2 flex items-center gap-1 select-none pointer-events-none">
+                        <span class="peer-checked:hidden">развернуть</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-base-200 py-8">
+        <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center gap-4 border-b border-base-300 pb-4 mb-6">
+                <div class="flex items-center gap-4">
+                    <img src="./img/Logo.png" alt="">
+                    <span class="text-sm opacity-70">📍 Москва</span>
+                </div>
+                <div class="flex gap-2">
+                    <button class="btn btn-sm btn-circle btn-primary">f</button>
+                    <button class="btn btn-sm btn-circle btn-primary">i</button>
+                    <button class="btn btn-sm btn-circle btn-primary">vk</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-sm mb-6">
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Доска объявлений</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Объявления</a>
+                    <a href="#" class="hover:text-primary opacity-80">Магазины</a>
+                    <a href="#" class="hover:text-primary opacity-80">Личный кабинет</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Сервисный центр</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Что мы чиним</a>
+                    <a href="#" class="hover:text-primary opacity-80">Адреса центров</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Интернет-магазин</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Каталог товаров</a>
+                    <a href="#" class="hover:text-primary opacity-80">Доставка и оплата</a>
+                    <a href="#" class="hover:text-primary opacity-80">Корзина</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Пользователям</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Гарантии</a>
+                    <a href="#" class="hover:text-primary opacity-80">Поддержка</a>
+                    <a href="#" class="hover:text-primary opacity-80">Вопрос-ответ</a>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs opacity-60 border-t border-base-300 pt-4">
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-primary">Политика</a>
+                    <a href="#" class="hover:text-primary">Соглашение</a>
+                </div>
+                <div>Dilly.ru 2026©</div>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+<script>
+    AOS.init({
+        duration: 700,
+        once: true
+    });
+</script>
+
+</html>

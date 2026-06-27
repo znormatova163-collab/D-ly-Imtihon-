@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.html">
+    <link rel="stylesheet" href="./shop.html">
+    <link rel="stylesheet" href="./smatrphone.html">
+    <link rel="stylesheet" href="./tailind.config.js">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <title>service</title>
+</head>
+
+<body>
+
+
+    <header class="navbar bg-base-100 shadow-md  z-50 transition-all duration-300">
+        <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] flex flex-col gap-4 py-3">
+
+            <div
+                class="w-full hidden lg:flex justify-between items-center text-xs opacity-70 border-b pb-2 border-base-300">
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-primary hover:underline transition">Доска объявлений</a>
+                    <a href="./service.html" class="hover:text-primary hover:underline transition">Сервисный центр</a>
+                    <a href="./index.html" class="text-primary font-bold">Интернет-магазин Dilly</a>
+                    <a href="#" class="hover:text-primary hover:underline transition">Скидки</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span>📍 Москва</span>
+                    <a href="#" class="hover:text-primary hover:underline transition">👤 Вход / Регистрация</a>
+                </div>
+            </div>
+
+
+            <section
+                class="bg-base-100 border-b border-base-200 py-3 sticky top-[76px] z-40 transition-all duration-200">
+                <div
+                    class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] flex flex-col md:flex-row items-center justify-between gap-4">
+
+                    <nav
+                        class="flex items-center gap-6 text-sm font-bold w-full md:w-auto justify-center md:justify-start">
+                        <a href="./aircenter.html"
+                            class="text-success flex items-center gap-1.5 hover:opacity-80 active:scale-95 transition-all">
+                            🛠️ Что мы чиним ❯
+                        </a>
+                        <a href="#"
+                            class="text-base-content flex items-center gap-1.5 opacity-80 hover:text-success hover:opacity-100 active:scale-95 transition-all">
+                            🏠 Адреса сервисов
+                        </a>
+                    </nav>
+
+                    <form
+                        class="flex flex-1 max-w-md join w-full shadow-sm rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+                        <div class="relative w-full flex items-center bg-base-200">
+                            <span class="absolute left-3 text-base-content/40 text-xs">🔍</span>
+                            <input type="text" placeholder="Я хочу чинить..."
+                                class="input input-sm join-item w-full bg-transparent pl-8 pr-3 text-xs focus:outline-none" />
+                        </div>
+                        <button type="submit"
+                            class="btn btn-sm btn-neutral join-item text-xs font-black px-5 h-[38px] hover:btn-primary active:scale-95 transition-all">
+                            Найти
+                        </button>
+                    </form>
+
+                    <button
+                        class="btn btn-sm btn-success text-white font-black px-6 rounded-full hover:scale-105 active:scale-95 shadow-md hover:shadow-lg transition-all w-full md:w-auto">
+                        Узнать цену
+                    </button>
+
+                </div>
+            </section>
+
+        </div>
+    </header>
+
+    <main>
+        <section class=" mt-[50px]">
+            <div class="carousel w-full flex items-center ">
+                <div id="item3" class="carousel-item w-full">
+                    <img src="./img/main banner servise.png" class="w-full" />
+                </div>
+                <div id="item4" class="carousel-item w-full">
+                    <img src="./img/Frame 592.png" class="w-full" />
+                </div>
+                <div id="item4" class="carousel-item w-full">
+                    <img src="./img/Frame 347.png" class="w-full" />
+                </div>
+            </div>
+            <div class="flex w-full justify-center gap-2 py-2">
+                <a href="#item1" class="btn btn-xs">1</a>
+                <a href="#item2" class="btn btn-xs">2</a>
+                <a href="#item2" class="btn btn-xs">3</a>
+
+            </div>
+        </section>
+
+        <section class="mt-16">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 items-center justify-between">
+
+                    <div class="flex items-center justify-center gap-4">
+                        <span class="font-black text-sm sm:text-base text-base-content">Быстро</span>
+                        <img src="./img/illustration servise page 2.png" alt="Icon"
+                            class="w-12 h-12 sm:w-16 sm:h-16 object-contain" />
+                    </div>
+
+                    <div class="flex items-center justify-center gap-4">
+                        <span class="font-black text-sm sm:text-base text-base-content whitespace-nowrap">С
+                            гарантией</span>
+                        <img src="./img/Group 319 (1).png" alt="Icon"
+                            class="w-12 h-12 sm:w-16 sm:h-16 object-contain" />
+                    </div>
+
+                    <div class="flex items-center justify-center gap-4">
+                        <span class="font-black text-sm sm:text-base text-base-content">Профессионально</span>
+                        <img src="./img/illustration servise 4.png" alt="Icon"
+                            class="w-12 h-12 sm:w-16 sm:h-16 object-contain" />
+                    </div>
+
+                    <div class="flex items-center justify-center gap-4">
+                        <span class="font-black text-sm sm:text-base text-base-content whitespace-nowrap">Отличная
+                            цена</span>
+                        <img src="./img/illustration servise 5.png" alt="Icon"
+                            class="w-12 h-12 sm:w-16 sm:h-16 object-contain" />
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="mt-16">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] text-center">
+
+                <h2 class="text-2xl font-black mb-8">Мы ремонтируем</h2>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 mb-6">
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (4).png" alt="Apple" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Apple</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (5).png" alt="Телефоны" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Телефоны</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (6).png" alt="Планшеты" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Планшеты</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (7).png" alt="Ноутбуки" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Ноутбуки</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (8).png" alt="Моноблоки" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Моноблоки</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (8).png" alt="Мониторы" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Мониторы</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (11).png" alt="ТВ, аудио" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">ТВ, аудио</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (12).png" alt="Бытовая техника" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Бытовая техника</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (13).png" alt="Фото и видео" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Фото и видео</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (14).png" alt="Орг техника" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Орг техника</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="/img/Frame 78 (15).png" alt="Оборудование" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Оборудование</span>
+                    </div>
+
+                    <div
+                        class="bg-base-200 p-4 rounded-2xl flex flex-col justify-between items-center min-h-[140px] hover:shadow-md transition-all cursor-pointer">
+                        <img src="./img/Frame 78 (16).png" alt="Инструменты" class="h-16 w-auto object-contain" />
+                        <span class="text-xs sm:text-sm font-bold mt-2">Инструменты</span>
+                    </div>
+
+                </div>
+
+                <button class="btn btn-sm btn-ghost text-primary font-bold">Показать еще</button>
+
+            </div>
+        </section>
+
+        <section class="mt-16 bg-base-100 border border-base-200 rounded-3xl p-6 shadow-xl">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] text-center">
+
+                <h2 class="text-2xl font-black mb-8">Неисправности</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left text-sm">
+
+                    <div class="flex flex-col gap-3">
+                        <div>🔧 Не работает гнездо зарядки</div>
+                        <div>🔧 Не работает аккумулятор</div>
+                        <div>🔧 Не работает динамик</div>
+                        <div>🔧 Не работает гнездо наушников</div>
+                        <div>🔧 Не работает вибрация</div>
+                        <div>🔧 Не работает звук</div>
+                    </div>
+
+                    <div class="flex flex-col gap-3">
+                        <div>🔧 Не работает микрофон</div>
+                        <div>🔧 Не работает GPS</div>
+                        <div>🔧 Не работает Bluetooth</div>
+                        <div>🔧 Не работает гироскоп</div>
+                        <div>🔧 Не работает кнопка громкости</div>
+                        <div>🔧 Не работает кнопки</div>
+                    </div>
+
+                    <div class="flex flex-col gap-3">
+                        <div>🔧 Не работает кнопка включения</div>
+                        <div>🔧 Не работает кнопка Home</div>
+                        <div>🔧 Не работает камера</div>
+                        <div>🔧 Не работает заряжается</div>
+                        <div>🔧 Не видит Sim-карту</div>
+                        <div>🔧 Не работает Wi-Fi</div>
+                    </div>
+
+                </div>
+
+                <button class="btn btn-sm btn-ghost mt-6 text-lg">▼</button>
+
+            </div>
+        </section>
+
+        <section class="mt-16 bg-base-100">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] text-center space-y-4">
+                <h2 class="text-2xl font-black text-success">Узнайте стоимость ремонта онлайн</h2>
+                <p class="text-sm font-bold">И получите скидку 5%</p>
+                <button class="btn btn-success text-white px-8">Узнать</button>
+            </div>
+        </section>
+
+        <section class="mt-16 bg-base-100">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] space-y-8">
+                <h2 class="text-2xl font-black text-center">Виды работ</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <div
+                        class="card bg-base-100 border border-base-200 p-5 shadow-md justify-between min-h-[320px] rounded-2xl hover:shadow-lg transition-all cursor-pointer">
+                        <div class="space-y-4">
+                            <div
+                                class="h-24 bg-base-200 rounded-xl flex items-center justify-center text-xs opacity-50">
+                                <img src="./img/illustration модульный ремонт.png" alt="">
+                            </div>
+                            <h3 class="font-black text-success text-center">Модульный ремонт</h3>
+                            <div class="text-xs space-y-2 opacity-80">
+                                <div>Замена блока питания</div>
+                                <div>Чистка от пыли</div>
+                                <div>Замена кнопок громкости</div>
+                                <div>Замена кнопки Home</div>
+                            </div>
+                        </div>
+                        <div class="text-right text-success font-bold mt-4">➔</div>
+                    </div>
+
+                    <div
+                        class="card bg-base-100 border border-base-200 p-5 shadow-md justify-between min-h-[320px] rounded-2xl hover:shadow-lg transition-all cursor-pointer">
+                        <div class="space-y-4">
+                            <div
+                                class="h-24 bg-base-200 rounded-xl flex items-center justify-center text-xs opacity-50">
+                                <img src="./img/Frame 29 (1).png" alt="">
+                            </div>
+                            <h3 class="font-black text-success text-center">Аппаратный ремонт</h3>
+                            <div class="text-xs space-y-2 opacity-80">
+                                <div>Ремонт датчика Face ID</div>
+                                <div>Замена шлейфа</div>
+                                <div>Ремонт сканера Touch ID</div>
+                                <div>Замена разъема наушников</div>
+                            </div>
+                        </div>
+                        <div class="text-right text-success font-bold mt-4">➔</div>
+                    </div>
+
+                    <div
+                        class="card bg-base-100 border border-base-200 p-5 shadow-md justify-between min-h-[320px] rounded-2xl hover:shadow-lg transition-all cursor-pointer">
+                        <div class="space-y-4">
+                            <div
+                                class="h-24 bg-base-200 rounded-xl flex items-center justify-center text-xs opacity-50">
+                                <img src="./img/Frame 29 (2).png" alt="">
+                            </div>
+                        </div>
+                        <h3 class="font-black text-success text-center">Компонентный ремонт</h3>
+                        <div class="text-xs space-y-2 opacity-80">
+                            <div>Замена Wi-Fi модуля</div>
+                            <div>Замена шлейфа</div>
+                            <div>Замена контроллера питания</div>
+                            <div>Замена контроллера U7</div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="card bg-base-100 border border-base-200 p-5 shadow-md justify-between min-h-[320px] rounded-2xl hover:shadow-lg transition-all cursor-pointer">
+                        <div class="space-y-4">
+                            <div
+                                class="h-24 bg-base-200 rounded-xl flex items-center justify-center text-xs opacity-50">
+                                <img src="./img/Frame 29 (3).png" alt="">
+                            </div>
+                            <h3 class="font-black text-success text-center">Программный ремонт</h3>
+                            <div class="text-xs space-y-2 opacity-80">
+                                <div>Снятие пароля Apple ID</div>
+                                <div>Восстановление True Tone</div>
+                                <div>Восстановление информации</div>
+                                <div>Диагностика</div>
+                            </div>
+                        </div>
+                        <div class="text-right text-success font-bold mt-4">➔</div>
+                    </div>
+                    <div class="text-right text-success font-bold mt-4">➔</div>
+
+                </div>
+
+
+
+            </div>
+            </div>
+        </section>
+
+        <section class="mt-16 bg-base-100">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] space-y-8">
+                <h2 class="text-2xl font-black text-center">Нам доверяют</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div
+                        class="card bg-base-100 border border-base-200 p-5 shadow-md rounded-2xl justify-between gap-4">
+                        <p class="text-xs sm:text-sm opacity-80 leading-relaxed">У меня сломался моноблок. Обзвонил
+                            много сервисов. Остановился на Dilly и не прогадал. Порадовали сроки диагностики и ремонта.
+                            Отдал, через день получил.</p>
+                        <div class="flex justify-between items-center text-xs">
+                            <span class="font-bold">👤 Юрий</span>
+                            <span class="opacity-50">16.05.2021</span>
+                        </div>
+                    </div>
+                    <div
+                        class="card bg-base-100 border border-base-200 p-5 shadow-md rounded-2xl justify-between gap-4">
+                        <p class="text-xs sm:text-sm opacity-80 leading-relaxed">У меня сломался моноблок. Обзвонил
+                            много сервисов. Остановился на Dilly и не прогадал. Порадовали сроки диагностики и ремонта.
+                            Отдал, через день получил.</p>
+                        <div class="flex justify-between items-center text-xs">
+                            <span class="font-bold">👤 Иван</span>
+                            <span class="opacity-50">18.01.2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between gap-4">
+                    <button class="btn btn-sm btn-circle btn-outline">❮</button>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 flex-1">
+                        <div
+                            class="card bg-base-100 border border-base-200 p-4 shadow-sm rounded-xl text-left justify-between gap-3">
+                            <p class="text-xs opacity-80 font-medium">«Спасибо, все сделали очень быстро и качественно»
+                            </p>
+                            <div class="flex justify-between text-[10px] opacity-50"><span class="font-bold">👤
+                                    Елена</span><span>12.04.2021</span></div>
+                        </div>
+                        <div
+                            class="card bg-base-100 border border-base-200 p-4 shadow-sm rounded-xl text-left justify-between gap-3">
+                            <p class="text-xs opacity-80 font-medium">«Спасибо, все сделали очень быстро и качественно»
+                            </p>
+                            <div class="flex justify-between text-[10px] opacity-50"><span class="font-bold">👤
+                                    Матвей</span><span>20.03.2021</span></div>
+                        </div>
+                        <div
+                            class="card bg-base-100 border border-base-200 p-4 shadow-sm rounded-xl text-left justify-between gap-3">
+                            <p class="text-xs opacity-80 font-medium">«Спасибо, все сделали очень быстро и качественно»
+                            </p>
+                            <div class="flex justify-between text-[10px] opacity-50"><span class="font-bold">👤
+                                    Дмитрий</span><span>25.12.2020</span></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-sm btn-circle btn-outline">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-16 bg-base-200 p-[40px]">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%] text-center space-y-6">
+
+                <div>
+                    <h2 class="text-2xl font-black">Остались вопросы?</h2>
+                    <p class="text-sm opacity-70">Оставьте заявку и нам менеджер свяжется с вами</p>
+                </div>
+
+                <form class="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-xl mx-auto">
+                    <div class="w-full text-left">
+                        <span class="text-xs font-bold block mb-1">Телефон</span>
+                        <input type="text" placeholder="+7 (123)-456-78-90" class="input input-bordered w-full" />
+                    </div>
+                    <button type="submit" class="btn btn-success text-white px-8 sm:mt-5">Заказать звонок</button>
+                </form>
+
+                <div class="flex items-center justify-center gap-2 text-sm font-bold">
+                    <span>Или позвоните сами</span>
+                    <a href="tel:+79684308820" class="text-success">
+                        📞 +7 (968) 430-88-20
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="mt-[150px] bg-base-100 py-8" data-aos="fade-up">
+            <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+
+                <div class="collapse collapse-arrow bg-base-100 p-0">
+                    <input type="checkbox" class="peer" />
+
+                    <div class="collapse-title p-0 min-h-0 flex flex-col gap-4">
+                        <h2 class="text-lg sm:text-xl font-black text-base-content">
+                            Вы хотите продать или купить что-либо быстро и выгодно?
+                        </h2>
+                        <div
+                            class="text-xs sm:text-sm opacity-60 leading-relaxed max-w-5xl peer-checked:hidden line-clamp-3">
+                            К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете всё,
+                            начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А если вы
+                            продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу задачу быстро
+                            и эффективно, для этого просто добавьте объявление бесплатно!
+                        </div>
+                    </div>
+
+                    <div class="collapse-content p-0 mt-4">
+                        <div class="text-xs sm:text-sm opacity-60 space-y-4 leading-relaxed max-w-5xl">
+                            <p>
+                                К вашим услугам доска бесплатных объявлений Dilly.ru. На нашем портале вы найдете
+                                всё, начиная от мелких бытовых приборов и заканчивая недвижимостью и автомобилями. А
+                                если вы продаёте товар, услугу, сдаёте или снимаете жильё, мы поможем решить вашу
+                                задачу быстро и эффективно, для этого просто добавьте объявление бесплатно!
+                            </p>
+                            <p>
+                                Широкий предложений товаров и услуг: Одежда и обувь, электроника и бытовая техника,
+                                недвижимость, автомобили, работа, предметы коллекционирования - здесь вы найдете
+                                объявления на любой вкус! Огромной аудиторией. Тысячи ваших потенциальных клиентов
+                                посещают наш сайт ежедневно. Не упускайте их, подайте объявление прямо сейчас!
+                                Удобством пользования. Продуманная структура разделов и поиск объявлений помогут вам
+                                быстро найти нужные предложения. А разместить объявление вы сможете всего в
+                                несколько кликов.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="text-xs font-bold text-primary cursor-pointer mt-2 flex items-center gap-1 select-none pointer-events-none">
+                        <span class="peer-checked:hidden">развернуть</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+    </main>
+
+    <footer class="bg-base-200 py-8">
+        <div class="container mx-auto max-w-[100%] w-[92%] lg:w-[85%]">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center gap-4 border-b border-base-300 pb-4 mb-6">
+                <div class="flex items-center gap-4">
+                    <img src="./img/Logo.png" alt="">
+                    <span class="text-sm opacity-70">📍 Москва</span>
+                </div>
+                <div class="flex gap-2">
+                    <button class="btn btn-sm btn-circle btn-primary">f</button>
+                    <button class="btn btn-sm btn-circle btn-primary">i</button>
+                    <button class="btn btn-sm btn-circle btn-primary">vk</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-sm mb-6">
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Доска объявлений</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Объявления</a>
+                    <a href="#" class="hover:text-primary opacity-80">Магазины</a>
+                    <a href="#" class="hover:text-primary opacity-80">Личный кабинет</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Сервисный центр</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Что мы чиним</a>
+                    <a href="#" class="hover:text-primary opacity-80">Адреса центров</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Интернет-магазин</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Каталог товаров</a>
+                    <a href="#" class="hover:text-primary opacity-80">Доставка и оплата</a>
+                    <a href="#" class="hover:text-primary opacity-80">Корзина</a>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="font-black">Пользователям</h3>
+                    <a href="#" class="hover:text-primary opacity-80">Гарантии</a>
+                    <a href="#" class="hover:text-primary opacity-80">Поддержка</a>
+                    <a href="#" class="hover:text-primary opacity-80">Вопрос-ответ</a>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs opacity-60 border-t border-base-300 pt-4">
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-primary">Политика</a>
+                    <a href="#" class="hover:text-primary">Соглашение</a>
+                </div>
+                <div>Dilly.ru 2026©</div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
